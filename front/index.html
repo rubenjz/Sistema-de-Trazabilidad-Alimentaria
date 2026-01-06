@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <h1>Sistema de Trazabilidad Alimentaria</h1>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Registrar Lote</h2>
+
+        <form id="loteForm">
+            <input type="text" id="producto" placeholder="Producto" required>
+            <input type="text" id="origen" placeholder="Origen" required>
+            <input type="date" id="fecha" required>
+
+            <button type="submit">Registrar</button>
+        </form>
+
+        <pre id="resultado"></pre>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
